@@ -1,0 +1,133 @@
+/* App container */
+.weather-app {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0);
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+}
+
+/* Heading */
+.weather-app h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+/* Samachar Toggle Button */
+.samachar-toggle-btn {
+  padding: 12px 24px;
+  border: none;
+  background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.samachar-toggle-btn:hover {
+  background: linear-gradient(135deg, #ee5a24, #ff6b6b);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6);
+}
+
+.samachar-toggle-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 10px rgba(255, 107, 107, 0.4);
+}
+
+.btn-icon {
+  font-size: 1.2rem;
+}
+
+/* Search box */
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.search-box input {
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  width: 250px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #e68900;
+}
+
+/* Current weather card */
+.weather-card {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 20px auto;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.weather-card h2 {
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+}
+
+.temp {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.desc {
+  font-size: 1.2rem;
+  text-transform: capitalize;
+}
+
+/* Forecast section */
+.forecast h3 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.forecast-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+} 
+
+.forecast-day {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 15px;
+  border-radius: 12px;
+  width: 150px;
+  color: rgb(0, 0, 0);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+.forecast-day:hover {
+  transform: translateY(-5px);
+}
